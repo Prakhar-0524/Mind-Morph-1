@@ -1,0 +1,4 @@
+project_id = "umkdsznhrrpdtwmqcyzs"
+
+[functions.analyze-personality]
+verify_jwt = false
